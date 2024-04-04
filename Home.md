@@ -8,3 +8,4 @@ training:
 2. edit `deep_interpolation.sh` and `multi_ophys_training_chen_lab_transfer.py` 
 * Search for TODO and change accordingly
 3. run deep_interpolation.sh 
+* `qsub deep_interpolation.sh`
